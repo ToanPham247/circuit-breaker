@@ -1,5 +1,9 @@
 # circuit-breaker
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+
+
 Stop hammering a failing dependency. A circuit breaker wraps calls to something
 that can fail (an API, an RPC node, a downstream service): after
 `failure_threshold` consecutive failures it **opens** and further calls fail
